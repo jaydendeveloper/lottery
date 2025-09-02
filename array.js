@@ -17,7 +17,7 @@ const getSortedLotteryNumbers = (arr)=> arr.toSorted();
 
 console.log("Sorted:", getSortedLotteryNumbers(otosSzamok))
 
-function numberOfHits(guesses, numbers){
+function getNumberOfHits(guesses, numbers){
 const hits = [];
 console.log("guesses:", guesses)
 console.log("numbers:", numbers)
